@@ -1,0 +1,2 @@
+ALTER TABLE public.tasks ADD COLUMN IF NOT EXISTS start_date date, ADD COLUMN IF NOT EXISTS due_date date;
+ALTER TABLE public.strategy_items ADD COLUMN IF NOT EXISTS start_date date, ADD COLUMN IF NOT EXISTS due_date date;
